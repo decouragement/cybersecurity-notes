@@ -1133,14 +1133,12 @@ getent hosts example.com
 
 ## Навигация
 
-Networking
+[[04 — Networking/00 — Networking|Networking]]
 
 ## Последовательность
 
-Предыдущая: Порты
+Предыдущая: [[04 — Networking/12 — Порты|Порты]]
 
-Текущая: DNS
+Следующая: [[04 — Networking/14 — DHCP|DHCP]]
 
-Следующая: DHCP
-
-Оглавление: Networking
+Оглавление: [[04 — Networking/00 — Networking|Networking]]
