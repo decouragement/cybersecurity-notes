@@ -927,14 +927,12 @@ b'Third'
 
 ## Навигация
 
-Networking
+[[04 — Networking/00 — Networking|Networking]]
 
 ## Последовательность
 
-Предыдущая: TCP
+Предыдущая: [[04 — Networking/10 — TCP|TCP]]
 
-Текущая: UDP
+Следующая: [[04 — Networking/12 — Порты|Порты]]
 
-Следующая: Порты
-
-Оглавление: Networking
+Оглавление: [[04 — Networking/00 — Networking|Networking]]
