@@ -947,14 +947,12 @@ sudo tcpdump -i lo -nn tcp port 8000
 
 ## Навигация
 
-Networking
+[[04 — Networking/00 — Networking|Networking]]
 
 ## Последовательность
 
-Предыдущая: Маршрутизация
+Предыдущая: [[04 — Networking/09 — Маршрутизация|Маршрутизация]]
 
-Текущая: TCP
+Следующая: [[04 — Networking/11 — UDP|UDP]]
 
-Следующая: UDP
-
-Оглавление: Networking
+Оглавление: [[04 — Networking/00 — Networking|Networking]]
