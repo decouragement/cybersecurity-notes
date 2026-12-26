@@ -1,10 +1,10 @@
 # Cybersecurity Notes
 
-База по КБ, компьютерным наукам и OSINT.
+A knowledge base for cybersecurity, computer science, and OSINT.
 
-Репозиторий представляет собой структурированный сборник теоретических материалов, практических примеров, инструментов и личных конспектов. (Находится на этапе разработки - стараюсь как можно скорее добавлять информацию.)
+A structured collection of theory, practical examples, tools, and personal study notes. This repository is a work in progress, with new material being added regularly.
 
-## Структура
+## Structure
 
 ```text
 ├── 01 - Computer Science
@@ -25,30 +25,29 @@
 └── 16 - OSINT
 ```
 
-## Использование
+## Usage
 
-Материалы представлены в формате Markdown (`.md`) и предназначены для работы в [Obsidian](https://obsidian.md/).
+All materials are available in Markdown (`.md`) and are intended to be used with [Obsidian](https://obsidian.md/).
 
-Для полноценной работы с конспектами, внутренними ссылками и графом знаний необходимо открыть репозиторий как хранилище Obsidian.
+Open the repository as an Obsidian vault to access the notes, internal links, and knowledge graph.
 
-### Установка и открытие
+### Getting started
 
-1. Скачать и установить [Obsidian](https://obsidian.md/download).
-2. Клонировать репозиторий:
+1. Download and install [Obsidian](https://obsidian.md/download).
+2. Clone the repository:
 
    ```bash
    git clone https://github.com/decouragement/cybersecurity-notes.git
    ```
 
-3. Запустить Obsidian.
-4. Выбрать `Open folder as vault` (Открыть папку как хранилище).
-5. Указать скачанную папку `cybersecurity-notes`.
+3. Launch Obsidian.
+4. Select `Open folder as vault`.
+5. Select the cloned `cybersecurity-notes` folder.
 
-### Обновление материалов
+### Updating
 
-Для получения актуальной версии материалов необходимо выполнить в папке репозитория:
+To get the latest updates, run the following command in the repository directory:
 
 ```bash
 git pull
 ```
-
